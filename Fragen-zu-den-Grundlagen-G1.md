@@ -46,7 +46,7 @@ http://www.funwebdev.com/index.php?page=17#article
 Eine Quelle von Informationen.   
 
 **7. Was versteht man unter URL, URN, URI?**  
-URL -   
+**U**niform Ressource Locator, Uniform Ressource Name, Uniform Ressource Identifier
 **8. Was ist die Rolle und sind die Vorteile des Domain Name System?**  
 **9. Beschreiben Sie die wesentlichen Schritte des domain name address resolution process!**  
 **10. Wie viele request Operationen werden zum Anzeigen einer einzelnen Web Seite ausgeführt?**  
