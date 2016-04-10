@@ -58,11 +58,11 @@ Ein weiterer Vorteil ist, dass IP-Adressen – etwa von Web-Servern – relativ 
 
 **9. Beschreiben Sie die wesentlichen Schritte des domain name address resolution process!** 
 
-                                   .                       
+                                   .                 **root-level**           
                                  / | \
-                               de com org
+                               de com org            **top-level domain**
                                /  
-                           microsoft
+                           microsoft                 **second-level domain**
                             /    \
                          www     dev
 
