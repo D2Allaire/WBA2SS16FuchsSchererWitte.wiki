@@ -69,15 +69,21 @@ Ein weiterer Vorteil ist, dass IP-Adressen – etwa von Web-Servern – relativ 
 1. Der Browser sendet eine Anfrage um die gesuchte Seite zufinden. Der erste Server, von dem die Anfrage bearbeitet wird ist der rekursive Resolver.
 2. Der Resolver schickt eine Anfrage an den root-server. Die root-server, die Weltweit betrieben werden kennen die DNS-Informationen über die top-level domains, wie z.b. com / de ...
 3. Jeder top-level Namensserver speichert die Adressinformationen für second-level domains. Wenn die Anfrage den Server erreicht so antwortet dieser mit der IP-Adresse des Namensservers des Domain
-4. Der rekursive Resolver sendet dann eine Anfrage an den Namensserver der Domain. Die IP-Adresse der Domain wird an den rekursiven Resolver zurück gesendet
+4. Der rekursive Resolver sendet dann eine Anfrage an den Namensserver der Domain(TLD-Server).Die IP-Adresse der Domain wird an den rekursiven Resolver zurück gesendet
 5. Die Internetseite wird angezeigt
 
 
 **10. Wie viele request Operationen werden zum Anzeigen einer einzelnen Web Seite ausgeführt?**  
 **11. Erklären Sie den Unterschied zwischen statischen und dynamischen Webseiten!**  
 
-Statische Websiten bestehen aus einem Dokument, dessen Inhalt sich nicht ändert, sondern fest ist. Dynamische Websiten hingegen besitzen ausführbare Skripts.  
+Statische Websiten bestehen aus einem Dokument, dessen Inhalt sich nicht ändert, sondern fest ist. Dynamische Websiten hingegen besitzen ausführbare Skripts. 
+ 
 **12. Erklären sie die Begriffe Anwendungslogik und Präsentationslogik!**  
+
+Die Anwendungslogik betrifft den Informationsgehalt der Ressource. Die Präsentationslogik betrifft die Informationsdarstellung.
+
+Es gibt Programmierpattern wie z.B. MVC die diese beiden Begriffe für "sauberes" programmieren aufgreifen.
+
 **13. Erklären Sie das Konzept der HTTP Status Codes!**  
 
 Der Status Code gibt Auskunft über die Übertragung zwischen Client und Server und befindet sich im HTTP Header.  
