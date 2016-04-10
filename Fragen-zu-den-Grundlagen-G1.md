@@ -57,7 +57,7 @@ Die Vorteile dieses Systems liegen auf der Hand. Namen lassen sich besser merken
 Ein weiterer Vorteil ist, dass IP-Adressen – etwa von Web-Servern – relativ risikolos geändert werden können. Da Internetteilnehmer nur den (unveränderten) DNS-Namen ansprechen, bleiben ihnen Änderungen der untergeordneten IP-Ebene weitestgehend verborgen. Da einem Namen auch mehrere IP-Adressen zugeordnet werden können, kann sogar eine einfache Lastverteilung per DNS (Load Balancing) realisiert werden.
 
 **9. Beschreiben Sie die wesentlichen Schritte des domain name address resolution process!** 
->
+
                                    .                 root-level        
                                  / | \
                                de com org            top-level domain
@@ -65,28 +65,12 @@ Ein weiterer Vorteil ist, dass IP-Adressen – etwa von Web-Servern – relativ 
                            microsoft                 second-level domain
                             /    \
                          www     dev
->
 
-
-   >                           Root DNS 
-                            s                          
-                           /        /            
-                          2        3
-                         /        / 
-                                 r 
-   USER ----1----s     DNS Server   -------------- 4----------s  Top-Level DNS     
-        r---8-----                  r--------------5----------
-                       s    
-                       |    |
-                       6    7
-                       |    |
-                            r
-                   Second-Level DNS
-
-s = send request
-r = recive response
-
-> 
+1. Der Browser sendet eine Anfrage um die gesuchte Seite zufinden. Der erste Server, von dem die Anfrage bearbeitet wird ist der rekursive Resolver.
+2. Der Resolver schickt eine Anfrage an den root-server. Die root-server, die Weltweit betrieben werden kennen die DNS-Informationen über die top-level domains, wie z.b. com / de ...
+3. Jeder top-level Namensserver speichert die Adressinformationen für second-level domains. Wenn die Anfrage den Server erreicht so antwortet dieser mit der IP-Adresse des Namensservers des Domain
+4. Der rekursive Resolver sendet dann eine Anfrage an den Namensserver der Domain. Die IP-Adresse der Domain wird an den rekursiven Resolver zurück gesendet
+5. Die Internetseite wird angezeigt
 
 
 **10. Wie viele request Operationen werden zum Anzeigen einer einzelnen Web Seite ausgeführt?**  
