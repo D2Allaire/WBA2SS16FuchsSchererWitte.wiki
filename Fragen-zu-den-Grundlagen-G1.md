@@ -68,7 +68,7 @@ Ein weiterer Vorteil ist, dass IP-Adressen – etwa von Web-Servern – relativ 
 
 
 
-                               Root DNS 
+   >                           Root DNS 
                             s                          
                            /        /            
                           2        3
@@ -85,6 +85,9 @@ Ein weiterer Vorteil ist, dass IP-Adressen – etwa von Web-Servern – relativ 
 
 s = send request
 r = recive response
+
+> 
+
 
 **10. Wie viele request Operationen werden zum Anzeigen einer einzelnen Web Seite ausgeführt?**  
 **11. Erklären Sie den Unterschied zwischen statischen und dynamischen Webseiten!**  
