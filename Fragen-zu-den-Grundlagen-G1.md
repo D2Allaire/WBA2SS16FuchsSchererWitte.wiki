@@ -56,7 +56,16 @@ Auflösung von Hostname in IP-Adresse.
 Die Vorteile dieses Systems liegen auf der Hand. Namen lassen sich besser merken als Zahlen und eine IP-Adresse kann genauso problemlos gewechselt werden. Da der Domain-Name der IP-Adresse hierachisch übergeordnet ist, können einer Domain auch mehrere IP-Adressen zugewiesen werden. 
 Ein weiterer Vorteil ist, dass IP-Adressen – etwa von Web-Servern – relativ risikolos geändert werden können. Da Internetteilnehmer nur den (unveränderten) DNS-Namen ansprechen, bleiben ihnen Änderungen der untergeordneten IP-Ebene weitestgehend verborgen. Da einem Namen auch mehrere IP-Adressen zugeordnet werden können, kann sogar eine einfache Lastverteilung per DNS (Load Balancing) realisiert werden.
 
-**9. Beschreiben Sie die wesentlichen Schritte des domain name address resolution process!**  
+**9. Beschreiben Sie die wesentlichen Schritte des domain name address resolution process!** 
+
+                                   .                       
+                                 / | \
+                               de com org
+                               /  
+                           microsoft
+                            /    \
+                         www     dev
+
 **10. Wie viele request Operationen werden zum Anzeigen einer einzelnen Web Seite ausgeführt?**  
 **11. Erklären Sie den Unterschied zwischen statischen und dynamischen Webseiten!**  
 
