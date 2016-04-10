@@ -58,13 +58,24 @@ Ein weiterer Vorteil ist, dass IP-Adressen – etwa von Web-Servern – relativ 
 
 **9. Beschreiben Sie die wesentlichen Schritte des domain name address resolution process!** 
 
-                                   .                 **root-level**           
+                                   .                 root-level        
                                  / | \
-                               de com org            **top-level domain**
+                               de com org            top-level domain
                                /  
-                           microsoft                 **second-level domain**
+                           microsoft                 second-level domain
                             /    \
                          www     dev
+
+                            ^ Root DNS 
+                           /     /            
+                          2    3
+                         /    /  
+              DNS Server     <
+                ^
+                |
+                1
+                |
+              User
 
 **10. Wie viele request Operationen werden zum Anzeigen einer einzelnen Web Seite ausgeführt?**  
 **11. Erklären Sie den Unterschied zwischen statischen und dynamischen Webseiten!**  
