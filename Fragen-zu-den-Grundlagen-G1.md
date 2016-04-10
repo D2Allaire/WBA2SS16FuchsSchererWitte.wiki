@@ -21,19 +21,48 @@ Nachteile:
 
 
 **3. Was versteht man unter dem Begriff Request for Comments (RFC)?**  
+
 Request for Comments ist eine liste, die WWW Protokolle, Kozepte und Standards archiviert.  
 
 **4. Was versteht man unter dem Client/Server Paradigma der Interaktion? Wie ist es vom peer-to-peer Paradigma abzugrenzen?**  
+ 
 Peer-to-peer: Kein Server nötig. Clients übernehmen sowohl die requests als auch die responses (z.B. Torrents).  
 
-**5. Beschreiben Sie Aufbau und Rolle des Uniform Ressource Locator!**  
-**6. Was versteht man unter dem Begriff Ressource?**  
+**5. Beschreiben Sie Aufbau und Rolle des Uniform Ressource Locator!** 
+
+```
+http://www.funwebdev.com/index.php?page=17#article    
+|             |             |        |      |
+1             2             3        4      5     
+       
+1. Protokoll   
+2. Domain  
+3. Path  
+4. Query String  
+5. Fragment  
+``` 
+**6. Was versteht man unter dem Begriff Resource?**  
+ 
+Eine Quelle von Informationen.   
+
 **7. Was versteht man unter URL, URN, URI?**  
+URL -   
 **8. Was ist die Rolle und sind die Vorteile des Domain Name System?**  
 **9. Beschreiben Sie die wesentlichen Schritte des domain name address resolution process!**  
 **10. Wie viele request Operationen werden zum Anzeigen einer einzelnen Web Seite ausgeführt?**  
-**11. Erklären Sie den Unterschied zwischen statischen und dynamischen Web Seiten!**  
+**11. Erklären Sie den Unterschied zwischen statischen und dynamischen Webseiten!**  
+
+Statische Websiten bestehen aus einem Dokument, dessen Inhalt sich nicht ändert, sondern fest ist. Dynamische Websiten hingegen besitzen ausführbare Skripts.  
 **12. Erklären sie die Begriffe Anwendungslogik und Präsentationslogik!**  
 **13. Erklären Sie das Konzept der HTTP Status Codes!**  
+
+Der Status Code gibt Auskunft über die Übertragung zwischen Client und Server und befindet sich im HTTP Header.  
+  
+|    Code          |    Bedeutung                 |     
+|    -------------   |:----------:               |    
+|    200           |   Ok                        |    
+|   404           |  not found                |    
+|   503           |  Internal server error     |      
+ 
 **14. Was versteht man unter einem Servlet?**   
 
