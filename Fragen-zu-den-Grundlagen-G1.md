@@ -57,7 +57,7 @@ Die Vorteile dieses Systems liegen auf der Hand. Namen lassen sich besser merken
 Ein weiterer Vorteil ist, dass IP-Adressen – etwa von Web-Servern – relativ risikolos geändert werden können. Da Internetteilnehmer nur den (unveränderten) DNS-Namen ansprechen, bleiben ihnen Änderungen der untergeordneten IP-Ebene weitestgehend verborgen. Da einem Namen auch mehrere IP-Adressen zugeordnet werden können, kann sogar eine einfache Lastverteilung per DNS (Load Balancing) realisiert werden.
 
 **9. Beschreiben Sie die wesentlichen Schritte des domain name address resolution process!** 
-
+>
                                    .                 root-level        
                                  / | \
                                de com org            top-level domain
@@ -65,7 +65,7 @@ Ein weiterer Vorteil ist, dass IP-Adressen – etwa von Web-Servern – relativ 
                            microsoft                 second-level domain
                             /    \
                          www     dev
-
+>
 
 
    >                           Root DNS 
