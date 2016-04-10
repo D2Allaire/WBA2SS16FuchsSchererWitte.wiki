@@ -46,9 +46,9 @@ http://www.funwebdev.com/index.php?page=17#article
 Eine Quelle von Informationen.   
 
 **7. Was versteht man unter URL, URN, URI?**  
--**U**niform **R**essource **L**ocator (einheitlicher Ressourcenanzeiger) 
--**U**niform **R**essource **N**ame (einheitlicher Ressourcenname)
--**U**niform **R**essource **I**dentifier (einheitlicher Bezeichner für Ressourcen)
+- **U**niform **R**essource **L**ocator (einheitlicher Ressourcenanzeiger) 
+- **U**niform **R**essource **N**ame (einheitlicher Ressourcenname)
+- **U**niform **R**essource **I**dentifier (einheitlicher Bezeichner für Ressourcen)
 
 **8. Was ist die Rolle und sind die Vorteile des Domain Name System?**  
 **9. Beschreiben Sie die wesentlichen Schritte des domain name address resolution process!**  
