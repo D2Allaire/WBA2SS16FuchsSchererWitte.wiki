@@ -69,22 +69,22 @@ Ein weiterer Vorteil ist, dass IP-Adressen – etwa von Web-Servern – relativ 
 
 
                                Root DNS 
-                            >                          
+                            s                          
                            /        /            
                           2        3
                          /        / 
-                                 ! 
-   USER ----1---->     DNS Server   -------------- 4---------->  Top-Level DNS     
-        !---8-----                  !--------------5----------
-                       >    
+                                 r 
+   USER ----1----s     DNS Server   -------------- 4----------s  Top-Level DNS     
+        r---8-----                  r--------------5----------
+                       s    
                        |    |
                        6    7
                        |    |
-                            !
+                            r
                    Second-Level DNS
 
-> send request
-! recive response
+s = send request
+r = recive response
 
 **10. Wie viele request Operationen werden zum Anzeigen einer einzelnen Web Seite ausgeführt?**  
 **11. Erklären Sie den Unterschied zwischen statischen und dynamischen Webseiten!**  
