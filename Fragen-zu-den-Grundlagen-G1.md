@@ -1,5 +1,3 @@
-Hier kommen die antworten rein
-
 **1. Erklären Sie die fünf wesentlichen Elemente des frühen Web, die immer noch die Kernelemente des modernen Web sind!**  
 - URL (Uniform Resource Locator) zum identifizieren einer Resource/Quelle.  
 - HTTP (Hypertext Transfer Protocol) welches beschreibt,  
