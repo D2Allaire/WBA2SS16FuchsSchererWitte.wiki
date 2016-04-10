@@ -6,6 +6,7 @@ Hier kommen die antworten rein
 - HTML (Hypertext Markup Language) zum veröffentlichen von Dokumenten.  
 - Software  
 - Einen Browser  
+
 **2. Beschreiben Sie Vor- und Nachteile von Browser-basierten Anwendungen im Vergleich zu installierten Anwedungen!**  
  
 Vorteile:  
