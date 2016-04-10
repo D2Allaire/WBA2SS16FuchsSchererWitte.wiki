@@ -1,9 +1,30 @@
 Hier kommen die antworten rein
 
 **1. Erklären Sie die fünf wesentlichen Elemente des frühen Web, die immer noch die Kernelemente des modernen Web sind!**  
+- URL (Uniform Resource Locator) zum identifizieren einer Resource/Quelle.  
+- HTTP (Hypertext Transfer Protocol) welches beschreibt,  
+- HTML (Hypertext Markup Language) zum veröffentlichen von Dokumenten.  
+- Software  
+- Einen Browser  
 **2. Beschreiben Sie Vor- und Nachteile von Browser-basierten Anwendungen im Vergleich zu installierten Anwedungen!**  
+ 
+Vorteile:  
+- Von jedem internetfähigem Gerät abrufbar.  
+- Von Platform unabhängig  
+- Wartbarkeit  
+
+Nachteile:  
+- Internetverbindung benötigt  
+- Mögliche Inkompatibilität mit verschiedenen Geräten  
+
+
+
 **3. Was versteht man unter dem Begriff Request for Comments (RFC)?**  
+Request for Comments ist eine liste, die WWW Protokolle, Kozepte und Standards archiviert.  
+
 **4. Was versteht man unter dem Client/Server Paradigma der Interaktion? Wie ist es vom peer-to-peer Paradigma abzugrenzen?**  
+Peer-to-peer: Kein Server nötig. Clients übernehmen sowohl die requests als auch die responses (z.B. Torrents).  
+
 **5. Beschreiben Sie Aufbau und Rolle des Uniform Ressource Locator!**  
 **6. Was versteht man unter dem Begriff Ressource?**  
 **7. Was versteht man unter URL, URN, URI?**  
