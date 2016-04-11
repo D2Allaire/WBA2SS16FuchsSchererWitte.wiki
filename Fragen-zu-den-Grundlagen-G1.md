@@ -3,7 +3,7 @@
 - HTTP (Hypertext Transfer Protocol): Protokoll zum Datentransfer (ursprünglich Hypertext) im Internet. 
 - HTML (Hypertext Markup Language) zum veröffentlichen von Dokumenten.  
 - Webserver, der Anfragen empfängt und darauf reagiert.   
-- Einen Browser  
+- Einen Browser, als plattformunabhängige Umgebung. 
 
 **2. Beschreiben Sie Vor- und Nachteile von Browser-basierten Anwendungen im Vergleich zu installierten Anwedungen!**  
  
