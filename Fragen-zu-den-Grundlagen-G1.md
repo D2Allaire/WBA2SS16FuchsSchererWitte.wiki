@@ -52,8 +52,12 @@ Eine Quelle von Informationen.
 **8. Was ist die Rolle und sind die Vorteile des Domain Name System?**  
 Auflösung von Hostname in IP-Adresse. 
 
-Die Vorteile dieses Systems liegen auf der Hand. Namen lassen sich besser merken als Zahlen und eine IP-Adresse kann genauso problemlos gewechselt werden. Da der Domain-Name der IP-Adresse hierachisch übergeordnet ist, können einer Domain auch mehrere IP-Adressen zugewiesen werden. 
+Die Vorteile dieses Systems liegen auf der Hand. Namen lassen sich besser merken als Zahlen und eine IP-Adresse kann genauso problemlos gewechselt werden. Da der Domain-Name der IP-Adresse hierachisch übergeordnet ist, können einer Domain auch mehrere IP-Adressen zugewiesen werden.  
+
+
 Das DNS hat eine Baum-Struktur (ROOT->TLD-Server->SLD-Server), und ermöglicht somit eine einfache, unabhängige Organisation der verschiedenen Instanzen. Durch Caching und Slave-Server / Weiterleitung können DNS-Informationen schnell abgerufen werden, und liegen auch bei Ausfall der entsprechenden Name-Server noch auf Secondary Name Servern oder Cache-Servern vor. 
+
+
 Ein weiterer Vorteil ist, dass IP-Adressen – etwa von Web-Servern – relativ risikolos geändert werden können. Da Internetteilnehmer nur den (unveränderten) DNS-Namen ansprechen, bleiben ihnen Änderungen der untergeordneten IP-Ebene weitestgehend verborgen. Da einem Namen auch mehrere IP-Adressen zugeordnet werden können, kann sogar eine einfache Lastverteilung per DNS (Load Balancing) realisiert werden.
 
 
