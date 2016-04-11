@@ -20,11 +20,12 @@ Nachteile:
 
 **3. Was versteht man unter dem Begriff Request for Comments (RFC)?**  
 
-Request for Comments ist eine liste, die WWW Protokolle, Kozepte und Standards archiviert.  
+Request for Comments ist eine Publikation, welche Informationen zu Protokollen, Konzepten und Standards des WWW enthalten.   
 
 **4. Was versteht man unter dem Client/Server Paradigma der Interaktion? Wie ist es vom peer-to-peer Paradigma abzugrenzen?**  
  
-Peer-to-peer: Kein Server nötig. Clients übernehmen sowohl die requests als auch die responses (z.B. Torrents).  
+Peer-to-Peer: Kein Server nötig. Clients übernehmen sowohl die Requests als auch die Responses (z.B. Torrents). 
+Bei Client/Server: Client schickt Request an Server, der dann eine Response zurückschickt.  
 
 **5. Beschreiben Sie Aufbau und Rolle des Uniform Ressource Locator!** 
 
@@ -52,7 +53,9 @@ Eine Quelle von Informationen.
 Auflösung von Hostname in IP-Adresse. 
 
 Die Vorteile dieses Systems liegen auf der Hand. Namen lassen sich besser merken als Zahlen und eine IP-Adresse kann genauso problemlos gewechselt werden. Da der Domain-Name der IP-Adresse hierachisch übergeordnet ist, können einer Domain auch mehrere IP-Adressen zugewiesen werden. 
+Das DNS hat eine Baum-Struktur (ROOT->TLD-Server->SLD-Server), und ermöglicht somit eine einfache, unabhängige Organisation der verschiedenen Instanzen. Durch Caching und Slave-Server / Weiterleitung können DNS-Informationen schnell abgerufen werden, und liegen auch bei Ausfall der entsprechenden Name-Server noch auf Secondary Name Servern oder Cache-Servern vor. 
 Ein weiterer Vorteil ist, dass IP-Adressen – etwa von Web-Servern – relativ risikolos geändert werden können. Da Internetteilnehmer nur den (unveränderten) DNS-Namen ansprechen, bleiben ihnen Änderungen der untergeordneten IP-Ebene weitestgehend verborgen. Da einem Namen auch mehrere IP-Adressen zugeordnet werden können, kann sogar eine einfache Lastverteilung per DNS (Load Balancing) realisiert werden.
+
 
 **9. Beschreiben Sie die wesentlichen Schritte des domain name address resolution process!** 
 
