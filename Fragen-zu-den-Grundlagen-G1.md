@@ -2,7 +2,7 @@
 - URL (Uniform Resource Locator) zum identifizieren einer Resource/Quelle.  
 - HTTP (Hypertext Transfer Protocol): Protokoll zum Datentransfer (ursprünglich Hypertext) im Internet. 
 - HTML (Hypertext Markup Language) zum veröffentlichen von Dokumenten.  
-- Software  
+- Webserver, der Anfragen empfängt und darauf reagiert.   
 - Einen Browser  
 
 **2. Beschreiben Sie Vor- und Nachteile von Browser-basierten Anwendungen im Vergleich zu installierten Anwedungen!**  
