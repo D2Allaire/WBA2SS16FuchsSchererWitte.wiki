@@ -71,23 +71,23 @@ Ein weiterer Vorteil ist, dass IP-Adressen – etwa von Web-Servern – relativ 
                             /    \
                          www     dev
 
-1. Der Browser sendet eine Anfrage um die gesuchte Seite zufinden. Der erste Server, von dem die Anfrage bearbeitet wird ist der rekursive Resolver.
-2. Der Resolver schickt eine Anfrage an den root-server. Die root-server, die Weltweit betrieben werden kennen die DNS-Informationen über die top-level domains, wie z.b. com / de ...
-3. Jeder top-level Namensserver speichert die Adressinformationen für second-level domains. Wenn die Anfrage den Server erreicht so antwortet dieser mit der IP-Adresse des Namensservers des Domain
-4. Der rekursive Resolver sendet dann eine Anfrage an den Namensserver der Domain(TLD-Server).Die IP-Adresse der Domain wird an den rekursiven Resolver zurück gesendet
-5. Die Internetseite wird angezeigt
+1. Der Browser schaut in der Host-Datei des Computers nach, ob die Zuordnung bereits gespeichert wurde. Wenn nicht, sendet er eine DNS Anfrage.
+2. Der NS der die Anfrage bearbeitet schaut nach ob die Zuordnung im Cache liegt, wenn nicht leitet er die Anfrage weiter. 3. Es wird eine Anfrage mit der TLD an den ROOT-Server geschickt, welcher alle TLD-Server kennt.
+4. Es wird eine Anfrage mit der SLD an den TLD-Server geschickt, welcher alle NS der zu der TLD gehörigen SLDs kennt.
+5. Es wird eine Anfrage an den Name Server der SLD geschickt, welcher mit der entsprechenden IP antwortet. Diese wird dann gecached und die Antwort an den Browser weitergeleitet.
+6. Die Internetseite wird angezeigt. 
 
 
 **10. Wie viele request Operationen werden zum Anzeigen einer einzelnen Web Seite ausgeführt?**  
 **11. Erklären Sie den Unterschied zwischen statischen und dynamischen Webseiten!**  
 
-Statische Websiten bestehen aus einem Dokument, dessen Inhalt sich nicht ändert, sondern fest ist. Dynamische Websiten hingegen besitzen ausführbare Skripts. 
+Statische Websiten bestehen aus einem Dokument, dessen Inhalt sich nicht ändert, sondern fest ist. Dynamische Webseiten haben dynamischen Inhalt, der beispielsweise aus einer Datenbank eingespeist wird. So können z.B. für jeden Benutzer unterschiedliche, an ihn angepasste Informationen angezeigt werden. 
  
 **12. Erklären sie die Begriffe Anwendungslogik und Präsentationslogik!**  
 
-Die Anwendungslogik betrifft den Informationsgehalt der Ressource. Die Präsentationslogik betrifft die Informationsdarstellung.
+Die Anwendungslogik (Model) betrifft die Logik bzw. Informationsgehalt der Ressourcen. Die Präsentationslogik (View) betrifft lediglich die Darstellung der Information. Der Controller dient als eine Art Schnittstelle: er empfängt eine Anfrage, beschafft sich die nötigen Informationen des Models, und leitet auf den entsprechenden View weiter. 
 
-Es gibt Programmierpattern wie z.B. MVC die diese beiden Begriffe für "sauberes" programmieren aufgreifen.
+Es gibt Design Patterns (MV* wie z.B. MVC oder MVVM), die diese beiden Begriffe für "sauberes" Programmieren aufgreifen. Somit sind beide Teile des Systems voneinander getrennt, und können eventuell unabhängig von einander gewartet oder wiederverwendet werden. 
 
 **13. Erklären Sie das Konzept der HTTP Status Codes!**  
 
