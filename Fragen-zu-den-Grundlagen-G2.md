@@ -1,20 +1,76 @@
 **1. Erklären Sie die Unterschiede geläufiger Standards für Zeichensätze im Web!**  
 
+Verschiedene Zeichensätze unterstützen unterschiedlich viele verschiedene Zeichen. Definieren eine Menge von Zeichen, einen Zeichenvorrat.
+
 **2. Erklären Sie das Konzept von Auszeichnungssprachen (Markup Languages)!**  
+
+Mit Auszeichnungssprachen werden Eigenschaften, Zugehörigkeiten und Darstellungsformen von Abschnitten eines Textes oder einer Datenmenge beschrieben.
+
+Sind definiert durch:
+•syntax: bescheibt Möglichkeiten und Einschränkungen des Vokabulars
+•semantik: wird durch schemaprozessor interpretiert, strukturieren automatisierte Verarbeitung, versehen inhalte/text mit meta/zusatzinfos, die interpretiert werden können
 
 **3. Was versteht man unter Marshalling?**  
 
+Marshalling ist das Umwandeln von strukturierten oder elementaren Daten in ein Format, das die Übermittlung an andere Prozesse ermöglicht.
+
 **4 .Erklären Sie die Rolle und Bedeutung von Schemasprachen für den Datenaustausch im Web!**  
+
+Schemasprache:
+•formale Sprache zum Ausdruck eines Schemas
+•definieren Grammatik für eine Auszeichnungssprache
+
+Bilden Standard für: Austausch von Daten, Gewinnung von Information, Interpretation & Bedeutung
+
 
 **5. Erklären Sie den Unterschied zwischen Wohlgeformtheit und Gültigkeit von XML Dokumenten!**  
 
+Wohlgeformtheit: Datei die Regeln von XML korrekt einhält, erfüllt syntaktische Anforderungen
+
+Gültigkeit: Wohlgeformt und zusätzlich noch validierbar / erfüllt die im Schema festgelegten Anforderungen
+
+
 **6. Was ist ein Element in einem XML Dokument?**  
+
+Die s werden in XML als Elemente bezeichnet. Sie können selber noch Unterelemente beinhalten.
+•Behälter für Informationen, gefüllt nach Schemaregeln
+•definiert hierarch Struktur
+
 
 **7. Erklären Sie das Konzept der namespaces!**  
 
+Namespaces definieren Gültigkeitsbereiche. Verschiedene Tags können in verschiedenen Namespaces unterschiedliche Bedeutungen haben. Sie werden durch URLs gekennzeichnet. Die URL muss dabei nicht existieren.
+•bildet -- Baumstruktur für Bezeichner von Obj -- zunehmnde Verästelung gibt zugriff auf Bezeichner
+•kapselt: -- unterschiedliche Elemente mit gleichen Bezeichnern
+
+
 **8. Erklären Sie den folgenden regulären Ausdruck ``` recipe (title,date,ingredient*,preparation,comment?,  nutrition,related*)```!**
 
+Ein Rezept besteht aus:
+-1 Titel
+-1 Datum
+-0-n Zutaten
+-1 Zubereitung
+-(0-n) opt Kommentare
+-1 Nährwerte (Liste, Teelle...)
+-0-n verwandten Rezepten (oder andere Datenstruktur)
+
+
 **9. Entwerfen Sie eine XML Sprache für Fahranweisungen. Als Beispiel für Fahranweisungen mag driving.txt dienen. Auch wenn grob-granulare Lösungen möglich sind, sollte hier eine fein-granulare Lösung entwickelt werden, damit eine automatische Verarbeitung etwa durch einen "Navigationsasssistenten" möglich wäre. Konvertieren Sie driving.txt in die von Ihnen entwickekte XML Sprache!**  
+
+<map>
+  <start></start>
+  <end></end>
+  <totaltime></totaltime>
+  <totaldistance></totaldistance>
+  <navigation>
+    <spot>
+      <direction></direction>
+      <description></desription>
+      <length></length>
+    </spot>
+  </navigation>
+</map>
 
 **10. Entwerfen Sie eine Schemasprache für die in der vorigen Aufgabe entwickelte XML Sprache!**  
   
