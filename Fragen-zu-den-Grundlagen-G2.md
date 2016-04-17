@@ -58,6 +58,58 @@ Ein Rezept besteht aus:
 
 **9. Entwerfen Sie eine XML Sprache für Fahranweisungen. Als Beispiel für Fahranweisungen mag driving.txt dienen. Auch wenn grob-granulare Lösungen möglich sind, sollte hier eine fein-granulare Lösung entwickelt werden, damit eine automatische Verarbeitung etwa durch einen "Navigationsasssistenten" möglich wäre. Konvertieren Sie driving.txt in die von Ihnen entwickekte XML Sprache!**  
 
+```
+<map>
+  <start></start>
+  <end></end>
+  <totaltime></totaltime>
+  <totaldistance></totaldistance>
+  <navigation>
+    <spot>
+      <direction></direction>
+      <description></desription>
+      <length></length>
+    </spot>
+  </navigation>
+</map>
+```
+### Alternativansatz
+```
+<meta>
+<start adress>
+<dest adress>
+<total_distance distance>
+<tottal_time time>
+</dest>
+<collection type="steps">
+
+<step id/number (0,1,2,3,4,5,6,7,8,9)*>
+    <action>
+    <waypoint>
+    <distance type=(km, m, miles,...)>Number</distance>
+</step>
+
+<action>
+    <name>(Start, Stay, Turn, Merge, Take, Exit, End)</name>
+    <direction> <attribute Slight> Left, Right, Straight </direction>
+</action>
+
+<waypoint>
+    <direction>onto, to, the, ...
+    <road>
+    <direction>[road|city]*     
+</waypoint>
+
+<adress>
+    <name>
+    <road> [a-z]* / String
+    <number> [1,9]* | [0,9]*
+    <city> [a-z]* / String
+    <state> [a-z]* / String
+    <country> [a-z]* / String
+</adress>
+```
+
 
 **10. Entwerfen Sie eine Schemasprache für die in der vorigen Aufgabe entwickelte XML Sprache!**  
   
