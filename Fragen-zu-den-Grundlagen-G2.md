@@ -146,3 +146,17 @@ Ein Rezept besteht aus:
 **12. Betrachten Sie die XML Schema Definition der Sprache XSLT 2.0 (Auch wenn eine Auseinandersetzung mit der Sprache XSLT in diesem Kapitel sinnvoll wäre, ist ein Verständnis von XSLT zur Bearbeitung der Übungsaufgabe nicht erforderlich)!**  
        1. Erklären Sie die Definition des ```comment``` Elements inklusive der Typen auf die die Definition Bezug nimmt!  
        2. Erklären Sie das Inhaltsmodell des ```function``` Elements!  
+
+
+***
+
+
+**Unterschied "Communication First" / "Code First"**
+**Wozu dient XSLT?**
+XSLT ist eine XML-Sprache, die dazu dient ein XML-Schema in ein anderes zu transformieren, um den Datenaustausch zu ermöglichen.
+**Wägen Sie die Verwendung von CSV gegenüber JSON als Datenaustauschformat ab.**
+**Wie lang ist eine UTF-16 Codierung eines Zeichens?**
+UTF-16 hat eine variable Länge und kann entweder 8 Bit oder 16 Bit lang sein.
+
+
+
