@@ -19,7 +19,7 @@ Benutzer können sich ebenso registrieren und Filme als gesehen markieren, um so
 **REST API**  
 
 Je nach Komplexitätsgrad:  
-`GET /					# (5) Filme abfragen`   
+`GET /     # (5) Filme abfragen`   
 `GET /user/{id}/watched		# Watchlist erhalten`  
 `POST/PUT /user/{id}/watched	# Neuer Eintrag in Watchlist`  
 `DELETE /user/{id}/watched		# Einträg aus Watchlist löschen`  
