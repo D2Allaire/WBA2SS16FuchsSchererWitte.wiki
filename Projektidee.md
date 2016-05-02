@@ -1,5 +1,5 @@
 # Today I’m Watching
-### YOUR DAILY NETFLIX SUGGESTION
+_YOUR DAILY NETFLIX SUGGESTION_
 
 Today I’m Watching (TIW) ist eine Webapplikation, welche jeden Tag einen anderen, auf Netflix verfügbaren Film vorschlägt. Hierbei kann nach Netflix-Region gefiltert werden.
 Benutzer können sich ebenso registrieren und Filme als gesehen markieren, um so keine wiederholten Empfehlungen zu bekommen. 
@@ -16,12 +16,13 @@ Benutzer können sich ebenso registrieren und Filme als gesehen markieren, um so
 * Registrierte Benutzer können ihre IMDB-Rating-List als CSV Datei hochladen, welche dann geparsed wird und die Einträge in die Watchlist der Benutzer eingefügt werden.  
 
 
-**REST API**
-Je nach Komplexitätsgrad:
-`GET /					# (5) Filme abfragen`
-`GET /user/{id}/watched		# Watchlist erhalten`
-`POST/PUT /user/{id}/watched	# Neuer Eintrag in Watchlist`
-`DELETE /user/{id}/watched		# Einträg aus Watchlist löschen`
-`POST /user				# Neuen User erstellen`
-`GET /user/{id} (Settings)		# User-Einstellungen erhalten`
-`PUT /user/{id} (Settings)		# User-Einstellungen ändern`
+**REST API**  
+
+Je nach Komplexitätsgrad:  
+`GET /					# (5) Filme abfragen`   
+`GET /user/{id}/watched		# Watchlist erhalten`  
+`POST/PUT /user/{id}/watched	# Neuer Eintrag in Watchlist`  
+`DELETE /user/{id}/watched		# Einträg aus Watchlist löschen`  
+`POST /user				# Neuen User erstellen`  
+`GET /user/{id} (Settings)		# User-Einstellungen erhalten`  
+`PUT /user/{id} (Settings)		# User-Einstellungen ändern`  
