@@ -5,3 +5,4 @@
 | /user/{id}          | GET    | User-Einstellungen erhalten          | -                 | application/json |
 | /user/{id}            | PUT | User-Einstellungen ändern                                                     | -                 | - |
 | /user/{id}/watched | DELETE   | Eintrag aus Watchlist löschen                                                         | application/json  | application/json |
+|/user/{id}/watched | get|
