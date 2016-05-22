@@ -3,5 +3,5 @@
 | ---------------------- | ------ | ----------------------------------------------------------------------------------- | ----------------- | ---------------- |
 | /user                 | POST    | Neuen User erstellen               | -                 | application/json |
 | /user/{id}          | GET    | User-Einstellungen erhalten          | -                 | application/json |
-|                        | DELETE | Löscht einen bestehenden Anime.                                                     | -                 | - |
+| /user/{id}            | PUT | User-Einstellungen ändern                                                     | -                 | - |
 |                        | POST   | Erstellt einen neuen Anime.                                                         | application/json  | application/json |
