@@ -4,4 +4,4 @@
 | /user                 | POST    | Neuen User erstellen               | -                 | application/json |
 | /user/{id}          | GET    | User-Einstellungen erhalten          | -                 | application/json |
 | /user/{id}            | PUT | User-Einstellungen ändern                                                     | -                 | - |
-|                        | POST   | Erstellt einen neuen Anime.                                                         | application/json  | application/json |
+| /user/{id}/watched | DELETE   | Eintrag aus Watchlist löschen                                                         | application/json  | application/json |
