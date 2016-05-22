@@ -6,3 +6,4 @@
 | /user/{id}            | PUT | User-Einstellungen ändern                                                     | -                 | - |
 | /user/{id}/watched | DELETE   | Eintrag aus Watchlist löschen                                                         | application/json  | application/json |
 |/user/{id}/watched | GET| Watchlist erhalten|-|application/jason|
+|/user/{id}/watched| POST | Neuer Eintrag in Watchlist | application/json | application/jason |
